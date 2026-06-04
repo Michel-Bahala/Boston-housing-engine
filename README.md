@@ -52,7 +52,7 @@ Le diagnostic final du modèle valide la robustesse scientifique de l'algorithme
 
 ### Métriques de Performance Principales
 * **RMSE (Marge d'erreur moyenne) :** Le modèle capture désormais la réalité du marché avec une déviation résiduelle minimale en milliers de dollars.
-* **R² Score (Variance expliquée) :** Le Feature Engineering hybride a permis un bond de performance spectaculaire, expliquant la majeure partie de la variance du prix des logements.
+* **R² Score (Variance expliquée) :** Le Feature Engineering hybride a permis un bond de performance spectaculaire, expliquant la majeure partie de la variance du prix des logements qui a conduit à R² Score de 0.8491%.
 
 ### Interprétation Graphique des Résidus & Coefficients
 1. **Linéarité Réel vs Prédit :** Le resserrement du nuage de points le long de la diagonale idéale confirme la suppression du flou prédictif intermédiaire et l'impact positif du nettoyage des outliers.
